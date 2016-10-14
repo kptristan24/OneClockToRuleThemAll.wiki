@@ -1,0 +1,3 @@
+Welcome to the OneClockToRuleThemAll wiki!
+
+This will be our first Blog post to cover the creation of this project. Over our first few weeks, we conceived our group and were able to meet with our client Victor Hsu. The basic Idea is to make a word clock from scratch with a mikrobus controller. There isn't much progress to report but we've investigated the cloud IDE as well as drafted and abstract for the project and the goals agreement with the client. There will be more soon so stay tuned!
