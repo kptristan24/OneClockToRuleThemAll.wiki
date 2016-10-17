@@ -1,3 +1,17 @@
 Welcome to the OneClockToRuleThemAll wiki!
 
-This will be our first Blog post to cover the creation of this project. Over our first few weeks, we conceived our group and were able to meet with our client Victor Hsu. The basic Idea is to make a word clock from scratch with a mikrobus controller. There isn't much progress to report but we've investigated the cloud IDE as well as drafted and abstract for the project and the goals agreement with the client. There will be more soon so stay tuned!
+Historically, the wristwatch has had one of two faces, analog or digital. These
+formats have provided a solid mix between function and fashion, but there are
+many other possible ways of visually representing the concept of time. One
+creative idea worth exploring is timekeeping through words and letters. The
+basis of our capstone project is to investigate making such a clock with a
+microcontroller, real time clock module, and a set of LED’s. We will combine
+this physical base with a software library of our creation to power a word clock.
+
+Examples: [QWLock](http://www.qlocktwo.com/)
+
+Contributors: Scott Metzsch, Tasman Thenell, and Tristan Hari
+
+Project Owner: Victor Hsu
+
+Guides/Instructors: Dr. Winters, and Kevin McGrath
