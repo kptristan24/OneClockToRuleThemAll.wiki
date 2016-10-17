@@ -1,6 +1,6 @@
 Welcome to the first blog from the One clock to rule them all project. Some of the other group members have already talked about what we accomplished this past week so I wanted to take a little time to talk about our dreams for this project.
 
-The goal for this project seems relatively simple: build a clock with a slightly unusual way of displaying time. But there is so much more beyond that. Most of our ideas related to stretch goals involve the idea of turning the 11x11 or 12x12 grid of letters into a pseudo screen that uses each letter as a pixel. Once we have a library of functionality to support that, the sky is really the limit. 
+The goal for this project seems relatively simple: build a clock with a slightly unusual way of displaying time. But there is so much more beyond that. Most of our ideas are related to stretch goals involve the idea of turning the 11x11 or 12x12 grid of letters into a pseudo screen that uses each letter as a pixel. Once we have a library of functionality to support that, the sky is really the limit. 
 
 Some initial ideas about what we could do with this:
 * A ticker tape style print out of the time
