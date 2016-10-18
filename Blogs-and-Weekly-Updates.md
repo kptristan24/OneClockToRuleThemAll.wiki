@@ -1,4 +1,4 @@
-#Fall 2016#
+###Fall 2016###
 Week 3:
 
 * [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Week-1-Update---Tristan-Hari)
