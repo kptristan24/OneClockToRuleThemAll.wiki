@@ -10,6 +10,8 @@ this physical base with a software library of our creation to power a word clock
 
 Examples: [QWLock](http://www.qlocktwo.com/)
 
+Weekly Updates: [Blog](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Blogs-and-Weekly-Updates)
+
 Contributors: Scott Metzsch, Tasman Thenell, and Tristan Hari
 
 Project Owner: Victor Hsu
