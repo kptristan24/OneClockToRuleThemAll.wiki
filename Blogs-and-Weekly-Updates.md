@@ -1,5 +1,7 @@
-Week 1:
+Week 3:
 
 * [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Week-1-Update---Tristan-Hari)
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Week-1-Update---Tasman-Thenell)
 * [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Week-1-Update-Scott-Metzsch)
+
+Week 4:
