@@ -5,3 +5,4 @@ Week 3:
 * [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Week-1-Update-Scott-Metzsch)
 
 Week 4:
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-2---Tasman-Thenell)
