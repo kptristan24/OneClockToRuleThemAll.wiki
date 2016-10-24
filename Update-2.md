@@ -1,0 +1,3 @@
+Second update! It would appear that our client was able to attain more of the hardware that is going to be required for this project which is great! Our team has been exploring options and potential paths to move forward online, as well as by talking with others in the CS field. Past that, we haven't been too busy with our project this week, simply because we are at a rather slow part of the development process. Either way we got feedback on our document and have realized what changes could be made to improve it, and have already gone to add those changes. Moving forward we're going to be doing more work with the micro controller and clock module soon!
+
+~Tristan
