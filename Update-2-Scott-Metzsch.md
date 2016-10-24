@@ -1,0 +1,3 @@
+This week we received feedback on our project proposal document. We will be adding to the sections that need to be addressed and send it back to our contact, Victor to get his signature on the changed that we have made to the document. Also this week I experimented more with the board and learn a bit more about how to use the logic board that we will be using for this clock. 
+
+This next work we will be doing is on the requirements document. This project will take more time and need more feedback and more writing to complete it. This will be due this coming Friday, the 28th of October.
