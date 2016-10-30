@@ -1,0 +1,3 @@
+This week we finalized our project proposal and got a signature of approval for the changes that we made. We also started and completed a draft of the Requirement Document and turned that in this Friday. We were a little unsure about how to write some of the sections and will hopefully get some feedback so we can do a better job for the final copy of the Requirements Document.
+
+In terms of messing around with the logic board I made some more progress on using the dial to control 4 LEDs on the board to count up in binary as the dial is turned. I have a basic idea of how a demo project works to control the brightness of the LED's but I will have to look into how they use the different positions of the dial to know how bright to make the LED's.
