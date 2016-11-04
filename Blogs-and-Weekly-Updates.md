@@ -13,3 +13,9 @@ Week 5:
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-3-Tasman-Thenell)
 * [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-3-Scott-Metzsch)
 * [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-3---Tristan-Hari)
+
+
+Week 5:
+* [Tasman Thenell]()
+* [Scott Metzsch]()
+* [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-4-Tristan-Hari)
