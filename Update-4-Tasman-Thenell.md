@@ -1,0 +1,5 @@
+Over the past week, the project has gone pretty smoothly but the documentation continues to be a slog. While we didn't face any direct problems, our project doesn't fit the normal scope of the requirements and specifications document very well. This meant that we could only use a very select subset of the 830 spec sections as most didn't fit our project very well. Even the sections we did pick still sound a little forced because our project boils down to build a clock...
+
+In the coming week we need to finish our Gantt chart and division of tasks for the project and start the literature review. These come hand in hand since we can't allocate what needs literary review without known who is going to be in charge of categories of tasks. This wasn't done by today because of some last minute readjustments with our client on Thursday afternoon. 
+
+Our other plans for the next week include working with some new hardware that has arrived. Now each member of the group has a microcontroller, RTC, and we have some programmable LEDs to start working with. We would like to start getting these components working with each in the coming weeks.
