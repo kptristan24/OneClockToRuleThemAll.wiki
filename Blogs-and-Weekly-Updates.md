@@ -21,6 +21,6 @@ Week 6:
 * [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-4-Tristan-Hari)
 
 Week 7:
-* [Tasman Thenell]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-5-Tasman-Thenell)
 * [Scott Metzsch]()
 * [Tristan Hari]()
