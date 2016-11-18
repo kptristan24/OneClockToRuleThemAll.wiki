@@ -27,6 +27,6 @@ Week 7:
 
 
 Week 8:
-* [Tasman Thenell]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Week-8-Update-Tasman-Thenell)
 * [Scott Metzsch]()
 * [Tristan Hari]()
