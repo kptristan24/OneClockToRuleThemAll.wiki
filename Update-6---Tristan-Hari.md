@@ -1,0 +1,3 @@
+This week was pretty laid back, we got our assignment done nice and early, and there wasn't much problems there. There was a little confusion with the manner in which we merged our individual contributions to this document however. Everyone did their part excellently well and in a timely manner, but attempting to merge our individual pieces cause some unfortunate splicing issues and we had to manually resolve those. Aside from that, all we really did this week was meet with out TA Jon, who as always was a pleasure to speak with and had some helpful insight about our current and future work for the term. Moving forward, we're awaiting feed back on our technical review and waiting for the next assignment!
+
+~Tristan
