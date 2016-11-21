@@ -1,0 +1,3 @@
+This week was not very eventful and the main project that we worked on was the tech review. We had a bit of an issue getting citations to correctly display in our latex file, but found a solution after a bit of time on google. Past working on the Tech review we met with out TA to get some feedback on past assignments. 
+
+We will be busy next week working on the design document and the progress report paper and recorded presentation. We will probably use OBS to record the presentation since it is free and easy to work with. This next week will filled with working on projects and papers for this class and others. 
