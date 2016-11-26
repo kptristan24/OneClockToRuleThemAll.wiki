@@ -1,0 +1,5 @@
+In the past week, we haven't done much other than planning related to our design document writeup. While this has been somewhat productive, the work we really need to have a more solid plan for the project hasn't really been done yet and likely won't be done until people get less busy when the term ends. 
+
+The current problem with this project is that it is very hardware dependent and as CS people, we don't know the hardware details already and doing research for the lit review was only so helpful. We really just need to be getting all the hardware to communicate and get that portion of development out of the way. Building any sort of plan and timeline of development without knowing about the inevitable pitfalls of hardware development we might encounter is slightly pointless.
+
+Not to make things sound completely negative, the project will probably end up fine. The flow of necessary work for our project and this term didn't fit very well with the typical document process that was set out for this term. That being said, we should be able to turn in a complete design document although our ability to follow it in the future might be less than some other groups. 
