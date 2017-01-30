@@ -5,6 +5,6 @@ Week 1:
 * [Scott Metzsch]()
 
 Week 2:
-* [Tristan Hari]()
+* [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-2)
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-2-Tasman-Thenell)
 * [Scott Metzsch]()
