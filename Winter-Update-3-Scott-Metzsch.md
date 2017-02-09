@@ -1,0 +1,5 @@
+This week we came to the conclusion that the current board we have will not be practical for our project. The main reason is that we will not be able to use this board is because of the learning overhead to get the board running and control the different pins will be too much of a time commitment for us to finish the project in a reasonable time. 
+
+We have purchased a Keyestudio Arduino Uno in replacement of the board. We choose this board because there are lots of tutorials, wiki's, and forums of information on the web. During this week we were also able to get the RTC to communicate with the board to print in the serial monitor. We realized that soldering the parts together was a bit difficult because of the size of the pins and small distance apart. To fix this issue we have purchased a set of 40 wires with a male pin connection on one side and a female on the other. This will help to let us plug in components as we need them. 
+
+We will need to set up a meeting with Victor to tell him about the changes to the board and show him what our progress has been so far.
