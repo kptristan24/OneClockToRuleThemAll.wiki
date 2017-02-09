@@ -1,0 +1,1 @@
+This week we didn't make much progress researching how to get our board up and running. I am having arm surgery up in Portland to remove a plate from my arm. We will work more on this next week when everyone is back together and not on pain meds.
