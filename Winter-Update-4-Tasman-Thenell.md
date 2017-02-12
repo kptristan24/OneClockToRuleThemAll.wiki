@@ -1,0 +1,5 @@
+Over the past week we have accomplished more hardware progress than during the entire rest of the project. Switching to a board with better support and documentation payed off in a massive way and we've already been able to get more hardware communication going on than we even came close to with the old board. 
+
+Resources that have proved very helpful include the AdaFruit LED library which got us up and running with lights in a matter of minutes. In my mind this is how easy it should be to get this kind of simple hardware running. More importantly, this is exactly what our client had in mind in terms of ease of use so that others can use what we write for this project.
+
+For next week we are going to try to get the RTC time set and be able to read the time as well as perhaps a way of displaying a condensed version of the time or date on a few LEDs. While this isn't a great product demo, it would probably suffice for a midterm progress update.
