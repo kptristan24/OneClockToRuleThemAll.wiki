@@ -1,0 +1,5 @@
+During the past week significant software progress has been made. Not only is using the new board been going smoothly, we also showed it to Victor for the first time and got his approval on the hardware. The highlights of that meeting were where we are going next with the project and getting some new hardware ordered (power supply, watch batteries, buttons).
+
+On the software side of things, we have figured out a few more capabilities of our LED software library. The LED's can now be run with only one light on at a time which means that power isn't an immediate concern for testing. This won't be usable in the long run because it relies on the code being simple enough to run almost instantly but it works for testing with only a few LEDs. In addition to that, Tristan figured out how to set the time on the RTC, read the time from the RTC, and setup alarms.
+
+We need to look into using hardware interrupt driven alarms as a means of idling the microcontroller going forward.
