@@ -10,7 +10,7 @@ this physical base with a software library of our creation to power a word clock
 
 Examples: [QWLock](http://www.qlocktwo.com/)
 
-Weekly Updates: [Fall Term](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Blogs-and-Weekly-Updates) ,[Winter Term](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Blogs-and-Weekly-Updates-Winter-Term)
+Weekly Updates: [Fall Term](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Blogs-and-Weekly-Updates), [Winter Term](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Blogs-and-Weekly-Updates-Winter-Term)
 
 Contributors: Scott Metzsch, Tasman Thenell, and Tristan Hari
 
