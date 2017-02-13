@@ -1,0 +1,5 @@
+This week has brought with it some massive changes to the project. Development had been stalled by an inability to find documentation about getting the hardware to work together or how to communicate with it in code. After one final sweep for any documentation we may have missed earlier in the project, we have decided to give up on this board.
+
+After weeks of frustration and minimal progress, this decision was very refreshing. Our research led us to an inexpensive Arduino Uno clone which keeps within the same goals that Victor had for the project: inexpensive, easy to develop for, accessible. The Uno board manages these things by also having a web IDE, coming with a wealth of documentation and hardware support libraries, and only costing around 10 dollars.
+
+While we probably should have figured out a change like this much earlier in the term, I'm hopeful that this will put us back on track for the overall project.
