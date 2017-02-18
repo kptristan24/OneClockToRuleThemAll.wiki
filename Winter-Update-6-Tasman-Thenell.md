@@ -1,0 +1,5 @@
+This week has marked an unfortunate return to what development felt like last term. We had to put aside all technical progress and work on documentation for the week. This was mostly wrapped up by Wednesday which is certainly more timely than usual for us.
+
+Serving as our Alpha for the project is a very basic program which can set the RTC time and then uses the RTC to accuratly display a binary clock of minutes and second on a strip of twelve LEDs. This isn't very technically impressive but it is well on the way to having the main functions the project requires and all the core hardware is talking.
+
+Going forward is mostly code and case design. We have plans for getting a small square section of clock face laser cut to try out letter sizes and to work on light diffusing materials to make the letters more legible. In addition to that, the actual code for powering the entire system needs to be cleaned up and first couple time display modes ironed out.
