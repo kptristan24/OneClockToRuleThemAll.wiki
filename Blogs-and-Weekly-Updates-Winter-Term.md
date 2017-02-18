@@ -26,5 +26,5 @@ Week 5:
 
 Week 6:
 * [Tristan Hari]()
-* [Tasman Thenell]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-6-Tasman-Thenell)
 * [Scott Metzsch]()
