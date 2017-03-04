@@ -28,3 +28,13 @@ Week 6:
 * [Tristan Hari]()
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-6-Tasman-Thenell)
 * [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-6-Scott-Metzsch)
+
+Week 7:
+* [Tristan Hari]()
+* [Tasman Thenell]()
+* [Scott Metzsch]()
+
+Week 8:
+* [Tristan Hari]()
+* [Tasman Thenell]()
+* [Scott Metzsch]()
