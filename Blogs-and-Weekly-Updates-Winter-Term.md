@@ -35,6 +35,6 @@ Week 7:
 * [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-7-Scott-Metzsch)
 
 Week 8:
-* [Tristan Hari]()
+* [Tristan Hari](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Winter-Update-8)
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-8-Tasman-Thenell)
 * [Scott Metzsch]()
