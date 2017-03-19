@@ -43,3 +43,8 @@ Week 9:
 * [Tristan Hari]()
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-9-Tasman-Thenell)
 * [Scott Metzsch]()
+
+Week 10:
+* [Tristan Hari]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Update-10-Tasman-Thenell)
+* [Scott Metzsch]()
