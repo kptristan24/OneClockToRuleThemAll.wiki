@@ -1,0 +1,5 @@
+Spring term is off to a relatively good start on the project but we have much to do. The largest concern is the slow pace of development on the case for the product. Even while the code is being developed, there are large parts of the project that can't be tested without a prototype display. The rest of the group was supposed to work on that this week so that might happen.
+
+On the code side of things, there are many things that need to be written but things are coming along well. Over Spring Break I started fleshing out the APIs for the display and timekeeping functionality. The idea is still to write a simple set of abstractions over the existing support offered by the libraries our project is using.
+
+The largest remaining piece of code that needs to be written is a scrolling text library. This is a relatively large undertaking combined with being hard to test because we lack a large enough test LED grid and a pixel font. There are several existing low resolution pixel fonts but neither of the best two are the exact size we want.
