@@ -5,5 +5,5 @@ Week 1:
 
 Week 2:
 * [Tristan Hari]()
-* [Tasman Thenell]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Spring-Update-2-Tasman-Thenell)
 * [Scott Metzsch]()
