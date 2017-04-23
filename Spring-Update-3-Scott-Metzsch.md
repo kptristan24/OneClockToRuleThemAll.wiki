@@ -1,0 +1,5 @@
+This week Tristan and I took the required quiz and orientation to be able to work in the wood shop. This was an hour long orientation on the rules and demos of how to correctly setup tools in the shop. We also received out test cut from Kevin that is in both wood and acrylic. The wood is a cheaper plywood that has some chips around the edges of letters and in between close letters. The acrylic cut has very crisp letters and will be a good option for the final produce. We can solve the issue of the wood chipping by switching to a harder wood for the final cut of the clock face. 
+
+The main problem we had with the test cut is the betters chipping when they are close to other letters. In an attempt to fix this we will scale down the letters and spacing the letters out more vertically.
+
+We plan to have a test box for the small letter grid cut sometime this week and hopefully be able to get a cut back from Kevin shortly after that. This way we can be closer to having a finished case design and can purchase the nicer materials for the final product. Also we will be meeting to solder each of our grids together since that is yet to be done. 
