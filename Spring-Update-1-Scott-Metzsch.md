@@ -1,0 +1,5 @@
+This week Tristan and I flushed out the design for how the case and different levels of the clock will go together. We designed the clock to have the 3 layers, back, led grid, and faceplate, all be removable to add the ability to interchange clock faces. Also we finished work with drawing up our two letter grids in CAD and for the test cut which is all the letters cut out in a small grid. We will talk with Kevin this week to set up test cuts and figure out when we will be able to get these clock faces cut. 
+
+When designing out case we had to find ways to get all these pieces cut and manufactured. These would be long cuts to have done on a CNC and we are looking into locations to cut material for the case on campus. Currently the only option that we are aware of is the wood shop in the crafting center.
+
+We plan to research more information on how we can use the wood shop in the crafting center this week and go through with certifications and whatnot that are required to use the tools.
