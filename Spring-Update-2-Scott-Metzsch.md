@@ -1,0 +1,5 @@
+This week we talked with Kevin about getting test cuts done on his CNC and he will be able to get these cut and returned to us in a quick time fashion. This will help us to speed up out testing of different letter sizes and spacings. We also looked into what is required to be able to use the wood shop in the crafting center and we will have to go through and take a safety quiz, attend an orientation, and pay for a membership to use the shop. We are planning to attend the orientation on the 18th.
+
+We had some problems when we were exporting our CAD drawing to a type Kevin wanted to use. The Q in our test grid has disappeared for some mysterious reason and we will have to look into why that letter disappeared. There were also a few problems associated with cutting the letters with holes that we worked with Kevin to solve. 
+
+Next week Tristan and I will get certified in the wood shop so we can start cutting prototypes of the clock case. We will also be working to finalize some of our poster sections and add more flair to it. 
