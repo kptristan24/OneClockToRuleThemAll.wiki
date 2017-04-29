@@ -1,0 +1,7 @@
+**P**rogress: During this past week the project has made good progress on several fronts. Tristan and Scott have sent off several new clockface designs to test out new prototype layouts as well as our first full grid. This 12x12 grid is hopefully close to what we will end up using for expo. 
+
+I've spent most of the week working getting scrolling text working. This has been a long time coming but a prototype version was working earlier in the week and in theory most of the code is about ready to be merged into the library code. With this, the process of displaying 1 or two lines of scrolling text is abstracted down to being only 3 function calls per loop: clear screen, updateText, and print screen.
+
+**P**roblems: The only problems we are experiencing right now are several aggravating requirements that have been added last minute to the code freeze. These included having more documentation than we were planning on including at this stage in the project as well as preliminary build instructions. While this aren't unreasonable requirements in and of themselves, they are unreasonable when we are only alerted to them three days in advance. 
+
+**P**lans: Throw together a bunch of place holder instructions and code to make it for the code freeze. Most core features are solid and have been done for some time but some fringe features, documentation, and build information/tutorials will need to be thrown together. 
