@@ -15,5 +15,5 @@ Week 3:
 
 Week 4:
 * [Tristan Hari]()
-* [Tasman Thenell]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Spring-Update-4-Tasman-Thenell)
 * [Scott Metzsch]()
