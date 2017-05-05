@@ -1,0 +1,5 @@
+This week we were able to get a test print and material off to Kevin of a large clock face. We met with Victor and talked about ideas he has for the design of our case. We suggested that we add a boarder to the gird that allow the micro controller to sit in that boarder and thus make one less layer so the clock can be thinner. 
+
+The main problems we have now relate to hardware issues. We have all the code written for the clock, but the main issue is that we don't have the skill in the hardware side of the project. This causes issues with regards to CNC cutting because we are not familiar with the CAM tools and control system. 
+
+We will work with Kevin to help smooth out any issues we have cutting out clock faces. We are a little bit concerned about having clocks for all 3 of us, but we should be able to pull through in the end.
