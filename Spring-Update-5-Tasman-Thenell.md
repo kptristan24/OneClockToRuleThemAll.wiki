@@ -1,0 +1,7 @@
+**P**rogress: During the past week the primary progress made was getting a version of our code ready for the code review. While the code isn't quite ready for expo, all the components mentioned in our requirements document are there either in working form or in a rough layout. The primary pieces I need to finish before expo are a menu for the alarm system, a color gradient generator based on time of day, and finishing the game of snake.
+
+Tristan and Scott have continued to make progress on getting the clockface and other case parts printed and the only thing holding us back at this point is turn around time with Kevin. 
+
+**P**roblems: Getting the clockface like we want it has been challenging. We've gone through two iterations of layouts this week and one of them might be good. The primary problem is that we don't know if the CAD file is correct as Kevin has been using wrong or sub-optimal software to control the cutting and it has produced inconsistent results. This is reaching the point where things are getting a little worrying about having a good looking product for Expo. It will probably work out fine but this is cutting things a little close.
+
+**P**lans: Finish off the remaining code this weekend and keep iterating on faceplate cuts. There isn't really anything else we can do and thankfully not really anything else we need to do except the midterm progress update.
