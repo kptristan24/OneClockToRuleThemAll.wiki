@@ -1,0 +1,7 @@
+**P**rogress: This week has marked good progress on the project which is very important with Expo under a week away. Major advancements include getting a full size grid of LEDs working and some major code testing that couldn't be done without the physical hardware. In addition to that, Scott figured out how to work around some laser cutting problems and sent off a final design for cutting to be what we show off at expo for the clock face.
+
+**P**roblems: We can't test the clock on full brightness or with a full range of colors until a larger power supply (4 amps @5v DC) gets here on Sunday. This isn't much of a problem but I had to change all colors used to primary colors to minimize power consumption so that we don't fry the Arduino board. Not really any other problems besides the long turn around times for laser cut parts. 
+
+**P**lans: On Saturday the team is getting together to assemble the final case. This may be hit or miss given our general lack of experience with woodworking but we've en listed the help of my Father who lives in town and has some experience and tools. Outside of this, the only other plans we have for the week are last minute software testing and finishing some menus and the game of Snake to show off at expo. 
+
+(and do the midterm progress update at some point...)
