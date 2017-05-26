@@ -32,3 +32,8 @@ Week 7:
 * [Tristan Hari]()
 * [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Spring-Update-7-Tasman-Thenell)
 * [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Spring-Update-7-Scott-Metzsch)
+
+Final Update:
+* [Tristan Hari]()
+* [Tasman Thenell](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Spring-Final-Update-Tasman-Thenell)
+* [Scott Metzsch](https://github.com/kptristan24/OneClockToRuleThemAll/wiki/Spring-Update-7-Scott-Metzsch)
