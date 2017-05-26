@@ -1,0 +1,5 @@
+This week we finalized the design for the clock face. The things that changed were the font of the clock. We switched to a monospaced font to fix the issue of unequally spaced letters and the second change was choosing a bolder font. This choice should have been made earlier and helped with cutting certain letters. The main issue we had with certain letters was that sections of them were too narrow and were unable to cut with the 1/16" bit. This will be the final cut for our clock and will hopefully get it back from Kevin Tuesday.
+
+One of our problem we figured out this week was that we cannot run our clock at full brightness in the color white. Since white is the combo of red, green, and blue and each LED uses 20mA we cannot run all the LEDs on the board that only handles 200mA.
+
+We plan on getting external power supply to solve the issue of power and will work next week on the final case assembly to finish out project on time. 
