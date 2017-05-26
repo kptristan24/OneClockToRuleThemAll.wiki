@@ -1,0 +1,5 @@
+This week we finished up our case and connected all the hardware just in time for expo. It was a bit of a scramble but the team pulled through and got the clock done. We got the case assembly done earlier in the week and then the light isolation and final assembly on Thursday. 
+
+The issue we had in final assembly was that the light bleed was a lot worse than we thought it was. The issue was that the waterproofing plastic on the LED strip acted like how fiber optics does. It spread the light out to the left and right 3 grid spaces. We were able to solve this with extra material vertically and pieces of cardboard over the LED strips to help isolate the light and cut down on the light bleed.
+
+Our plans for the next week are to finish up documentation and a few memory issues that we ran into at the last minute when attempting to run Snake on our clock.
